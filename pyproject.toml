@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cluster-lab"
+version = "0.1.0"
+description = "Clustering analysis CLI for numeric CSV data: k-means (k-means++), hierarchical clustering, DBSCAN, silhouette/Davies-Bouldin/Calinski-Harabasz metrics and elbow analysis. Pure Python standard library, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["clustering", "k-means", "dbscan", "hierarchical-clustering", "silhouette", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+cluster-lab = "cluster_lab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/zhengas2o3/cluster-lab"
+
+[tool.setuptools]
+packages = ["cluster_lab"]
